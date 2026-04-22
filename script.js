@@ -35,6 +35,7 @@ highlightListItems();
 /* ======================================= */
 // --- Task 8: Dynamic Element Creation ---
 function createTimestamp() {
+  statusOutput.innerHTML = "<p>Current Status Information:</p>"
   const span = document.createElement("span");
   span.innerHTML = new Date().toLocaleTimeString();
   statusOutput.appendChild(span);
